@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: {{ .Release.Name }}-nginx-configmap
+
+data:
+  APP_NAME: {{ .Values.appName }}
+  APP_ENV: {{ .Values.appEnv }}
+  DB_HOST: {{ .Values.dbHost }}
+  DB_PORT: {{ .Values.dbPort }}

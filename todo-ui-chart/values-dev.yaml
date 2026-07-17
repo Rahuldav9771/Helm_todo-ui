@@ -1,0 +1,8 @@
+replicaCount: 2
+containerPort: 8080
+servicePort: 80
+Imagename: "nginx:latest"
+appName: "Todo Application"
+appEnv: "Development"
+dbHost: "mysql-service"
+dbPort: "3306"
